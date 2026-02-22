@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Horse_Breeds_Quiz">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/Horse_Breeds_Quiz.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
